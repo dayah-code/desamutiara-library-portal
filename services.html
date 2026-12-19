@@ -7,7 +7,11 @@
   <!-- Bootstrap 5 CSS CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Custom CSS -->
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Person 2 custom CSS (tables, form, map) -->
+  <link rel="stylesheet" href="css/person2-styles.css">
 </head>
 <body>
 
@@ -49,58 +53,178 @@
     </div>
   </nav>
 
-  <!-- Hero Banner -->
+  <!-- Page Header -->
   <header class="hero-section text-white text-center py-5">
-    <div class="container py-5">
-      <h1 class="display-4 fw-bold">Welcome to Desa Mutiara Library</h1>
-      <p class="lead mb-4">Your neighborhood hub for books, quiet study spaces, and lifelong learning.</p>
-      <a href="contact.html" class="btn btn-warning btn-lg fw-semibold">Become a Member</a>
+    <div class="container py-4">
+      <h1 class="display-5 fw-bold">Our Services</h1>
+      <p class="lead mb-0">Everything you need to read, learn and grow, free and open to the community.</p>
     </div>
   </header>
 
-  <!-- Main Content: Highlights -->
   <main class="container my-5">
-    <div class="row text-center g-4 mb-5">
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm feature-card">
-          <div class="card-body">
-            <h5 class="card-title fw-bold">10,000+ Books</h5>
-            <p class="card-text">Explore fiction, academic journals, magazines, and children's collections.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm feature-card">
-          <div class="card-body">
-            <h5 class="card-title fw-bold">Free Wi-Fi & Study Rooms</h5>
-            <p class="card-text">Quiet individual desks and reservable group discussion rooms for students.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm feature-card">
-          <div class="card-body">
-            <h5 class="card-title fw-bold">Community Programs</h5>
-            <p class="card-text">Weekly kids' storytelling, digital literacy workshops, and book clubs.</p>
-          </div>
-        </div>
-      </div>
-    </div>
 
-    <!-- Video Section (Required by rubric) -->
-    <section class="my-5 text-center">
-      <h2 class="fw-bold mb-3">Take a Virtual Tour</h2>
-      <p class="text-muted mb-4">See what awaits you inside Desa Mutiara Library.</p>
-      <div class="video-wrapper mx-auto">
-        <!-- Replace the src below with your YouTube embed link or a local <video> tag -->
-        <div class="ratio ratio-16x9">
-          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Library Tour Video" allowfullscreen></iframe>
+    <!-- ===== SERVICE CARDS ===== -->
+    <section class="mb-5">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card service-card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-journal-bookmark service-icon"></i>
+              <h5 class="card-title mt-3">Book Lending</h5>
+              <p class="card-text">Borrow from over 10,000 books, journals, magazines and children's titles.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card service-card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-people service-icon"></i>
+              <h5 class="card-title mt-3">Study Rooms</h5>
+              <p class="card-text">Quiet desks and group discussion rooms, bookable in advance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card service-card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-wifi service-icon"></i>
+              <h5 class="card-title mt-3">Free Wi-Fi</h5>
+              <p class="card-text">Fast, free internet for all registered members.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card service-card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-pc-display service-icon"></i>
+              <h5 class="card-title mt-3">Digital Resources</h5>
+              <p class="card-text">E-books, online databases and public computers.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- ===== OPENING HOURS & BORROWING (dropdown: #hours) ===== -->
+    <section id="hours" class="mb-5">
+      <h2 class="section-title">Opening Hours &amp; Borrowing</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle custom-table">
+          <caption>Closed on public holidays.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Opening Time</th>
+              <th scope="col">Closing Time</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>-</td><td>-</td><td><span class="badge bg-danger">Closed</span></td></tr>
+            <tr><td>Tuesday – Friday</td><td>9:00 AM</td><td>6:00 PM</td><td><span class="badge bg-success">Open</span></td></tr>
+            <tr><td>Saturday</td><td>9:00 AM</td><td>5:00 PM</td><td><span class="badge bg-success">Open</span></td></tr>
+            <tr><td>Sunday</td><td>10:00 AM</td><td>4:00 PM</td><td><span class="badge bg-warning text-dark">Half Day</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="mt-4 mb-3 sub-title">Borrowing Rules</h4>
+      <ul class="list-group list-group-flush rules-list">
+        <li class="list-group-item"><i class="bi bi-check2-square"></i> Bring your membership card every time you borrow.</li>
+        <li class="list-group-item"><i class="bi bi-check2-square"></i> Each item can be renewed once, if no one has reserved it.</li>
+        <li class="list-group-item"><i class="bi bi-check2-square"></i> Late returns are charged RM 0.20 per book per day.</li>
+        <li class="list-group-item"><i class="bi bi-check2-square"></i> Lost or damaged books must be replaced or paid for.</li>
+      </ul>
+    </section>
+
+    <!-- ===== STUDY ROOMS & WI-FI (dropdown: #rooms) ===== -->
+    <section id="rooms" class="mb-5">
+      <h2 class="section-title">Study Rooms &amp; Wi-Fi</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle custom-table">
+          <thead>
+            <tr>
+              <th scope="col">Room</th>
+              <th scope="col">Capacity</th>
+              <th scope="col">Facilities</th>
+              <th scope="col">Booking</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Quiet Study Area</td><td>40 seats</td><td>Individual desks, power sockets</td><td>Walk-in</td></tr>
+            <tr><td>Discussion Room A</td><td>6 people</td><td>Whiteboard, TV screen</td><td>2 hours per booking</td></tr>
+            <tr><td>Discussion Room B</td><td>10 people</td><td>Whiteboard, projector</td><td>2 hours per booking</td></tr>
+            <tr><td>Kids' Reading Corner</td><td>15 children</td><td>Carpet area, picture books</td><td>Walk-in</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert wifi-box mt-3" role="note">
+        <i class="bi bi-wifi"></i> <strong>Free Wi-Fi:</strong> Connect to <strong>DesaMutiara_Member</strong> and log in with your membership number.
+      </div>
+    </section>
+
+    <!-- ===== DIGITAL RESOURCES (dropdown: #digital) ===== -->
+    <section id="digital" class="mb-5">
+      <h2 class="section-title">Digital Resources</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card service-card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-tablet"></i> E-Book Library</h5>
+              <p class="card-text">Borrow e-books and audiobooks on your phone or tablet, 24/7.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-database"></i> Online Databases</h5>
+              <p class="card-text">Access academic journals, newspapers and research databases for free.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-printer"></i> Computers &amp; Printing</h5>
+              <p class="card-text">12 public computers with printing at RM 0.10 per page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MEMBERSHIP PACKAGE COMPARISON ===== -->
+    <section id="membership">
+      <h2 class="section-title">Membership Packages</h2>
+      <div class="table-responsive">
+        <table class="table table-bordered text-center align-middle custom-table">
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col">Kids<br><small>(Under 12)</small></th>
+              <th scope="col">Student</th>
+              <th scope="col">Adult</th>
+              <th scope="col">Family</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Yearly Fee</th><td>Free</td><td>RM 5</td><td>RM 10</td><td>RM 20</td></tr>
+            <tr><th scope="row">Books per Loan</th><td>2</td><td>4</td><td>5</td><td>10</td></tr>
+            <tr><th scope="row">Loan Period</th><td>14 days</td><td>14 days</td><td>21 days</td><td>21 days</td></tr>
+            <tr><th scope="row">Wi-Fi &amp; Digital Resources</th><td><i class="bi bi-x-circle text-danger"></i></td><td><i class="bi bi-check-circle text-success"></i></td><td><i class="bi bi-check-circle text-success"></i></td><td><i class="bi bi-check-circle text-success"></i></td></tr>
+            <tr><th scope="row">Study Room Booking</th><td><i class="bi bi-x-circle text-danger"></i></td><td><i class="bi bi-check-circle text-success"></i></td><td><i class="bi bi-check-circle text-success"></i></td><td><i class="bi bi-check-circle text-success"></i></td></tr>
+            <tr><th scope="row">Kids' Programmes</th><td><i class="bi bi-check-circle text-success"></i></td><td><i class="bi bi-x-circle text-danger"></i></td><td><i class="bi bi-x-circle text-danger"></i></td><td><i class="bi bi-check-circle text-success"></i></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="text-center mt-3">
+        <a href="contact.html" class="btn btn-custom btn-lg"><i class="bi bi-person-plus"></i> Become a Member</a>
+      </div>
+    </section>
+
   </main>
 
-  <!-- Shared Footer -->
   <footer class="custom-footer text-white py-4 mt-5">
     <div class="container text-center">
       <p class="mb-1"><strong>Desa Mutiara Library</strong> | 123 Lorong Ilmu, Petaling Jaya, Selangor</p>

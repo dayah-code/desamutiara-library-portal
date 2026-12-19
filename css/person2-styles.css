@@ -1,0 +1,111 @@
+/* =========================================================
+   person2-styles.css  (Person 2: services.html & contact.html)
+   Matches Person 1's css/style.css brown theme.
+   Only adds NEW classes - does not change Person 1's navbar,
+   footer, hero or video wrapper.
+   ========================================================= */
+
+:root {
+  --espresso: #4e342e;   /* same as Person 1 navbar/footer */
+  --walnut: #795548;     /* same as Person 1 card accent */
+  --gold: #ffd166;       /* same as Person 1 hover colour */
+  --beige: #efebe9;      /* same as Person 1 dropdown hover */
+}
+
+/* ---------- Section titles ---------- */
+.section-title {
+  color: var(--espresso);
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-left: 12px;
+  border-left: 5px solid var(--walnut);
+}
+.sub-title { color: var(--walnut); font-weight: 600; }
+
+/* Stop sticky navbar from covering section titles when using dropdown links */
+section[id] { scroll-margin-top: 80px; }
+
+/* ---------- Service cards ---------- */
+.service-card {
+  border: none;
+  border-top: 4px solid var(--walnut);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.service-icon { font-size: 2.5rem; color: var(--walnut); }
+.service-card .card-title .bi { color: var(--walnut); margin-right: 6px; }
+
+/* ---------- Custom table ---------- */
+.custom-table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.custom-table thead th {
+  background-color: var(--espresso);
+  color: #fff;
+  text-align: center;
+}
+.custom-table tbody tr:nth-child(even) > * { background-color: #f6f1ec; }
+.custom-table tbody tr:hover > * { background-color: var(--beige); }
+.custom-table caption { caption-side: bottom; font-style: italic; }
+.custom-table .bi { font-size: 1.3rem; }
+
+.rules-list .list-group-item { background-color: transparent; }
+.rules-list .bi { color: var(--walnut); margin-right: 8px; }
+
+.wifi-box {
+  background-color: var(--beige);
+  border-left: 5px solid var(--gold);
+  color: var(--espresso);
+}
+
+/* ---------- Custom form ---------- */
+.form-wrapper {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border-top: 4px solid var(--walnut);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.form-wrapper .form-label { font-weight: 600; color: var(--espresso); }
+.form-wrapper .form-control:focus,
+.form-wrapper .form-select:focus {
+  border-color: var(--walnut);
+  box-shadow: 0 0 0 0.2rem rgba(121, 85, 72, 0.3);
+}
+.form-wrapper .form-check-input:checked {
+  background-color: var(--walnut);
+  border-color: var(--walnut);
+}
+
+/* ---------- Buttons ---------- */
+.btn-custom {
+  background-color: var(--espresso);
+  color: #fff;
+  border: none;
+}
+.btn-custom:hover { background-color: var(--walnut); color: var(--gold); }
+
+/* ---------- Contact info & map ---------- */
+.contact-info li { margin-bottom: 15px; font-size: 1.05rem; }
+.contact-info .bi { color: var(--walnut); margin-right: 10px; }
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 576px) {
+  .form-wrapper { padding: 20px; }
+}

@@ -1,0 +1,56 @@
+/* Global styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faf6f0; /* Soft warm cream background */
+  color: #3e2723; /* Deep dark brown text */
+}
+
+/* Custom Navbar & Dropdown */
+.custom-navbar {
+  background-color: #4e342e; /* Rich espresso brown */
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffd166; /* Warm gold hover */
+}
+
+.dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-item:hover {
+  background-color: #efebe9; /* Light warm beige hover */
+  color: #4e342e;
+}
+
+/* Hero Banner */
+.hero-section {
+  background: linear-gradient(rgba(78, 52, 46, 0.85), rgba(78, 52, 46, 0.85)),
+              url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+}
+
+/* Feature Cards */
+.feature-card {
+  border: none;
+  border-top: 4px solid #795548; /* Medium walnut brown accent */
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Video Wrapper */
+.video-wrapper {
+  max-width: 800px;
+  border: 5px solid #4e342e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer */
+.custom-footer {
+  background-color: #4e342e;
+}

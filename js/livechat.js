@@ -20,7 +20,7 @@
   // Optional: paste your Tawk.to "Direct Chat Link" here
   // (Tawk.to dashboard > Administration > Chat Widget > Direct Chat Link)
   // Example: "https://tawk.to/chat/1234567890abcdef/1abcdefgh"
-  const TAWK_TO_LINK = "";
+  const TAWK_TO_LINK = "https://tawk.to/chat/6b28013e6b736e44035bcca4/1kaa49o3i";
 
   const LIBRARY = {
     phone: "03-1234 5678",
